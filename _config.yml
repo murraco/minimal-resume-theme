@@ -2,12 +2,12 @@
 title: Mauricio Urraco
 description: Portfolio of Mauricio Urraco, a senior software engineer with 10+ years of experience building web platforms, payment systems, and cloud infrastructure.
 lang: en
-# Open Graph / Twitter Card image (site root path). Set site url for correct absolute URLs when sharing.
+# Open Graph / Twitter Card image (site root path); resolved against url below.
 social_image: /assets/favicon.png
 og_locale: en_US
 theme_color: "#1a222c"
 # baseurl: "" # the subpath of your site, e.g. /blog
-# url: "localhost:3000" # the base hostname & protocol for your site e.g. http://willianjusten.com.br
+url: "https://jekyll-theme-minimal-resume.netlify.app" # the base hostname and protocol of your site
 
 # User settings
 username: Mauricio Urraco
