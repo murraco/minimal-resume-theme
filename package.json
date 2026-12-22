@@ -1,5 +1,5 @@
 {
-  "name": "jekyll-theme-minimal-resume",
+  "name": "minimal-resume-theme",
   "version": "1.0.0",
   "description": "Minimal Jekyll theme for a one-page resume",
   "private": true,
@@ -10,13 +10,13 @@
     "test": "echo \"No automated tests\" && exit 0"
   },
   "author": "Mauricio Urraco",
-  "homepage": "https://github.com/murraco/jekyll-theme-minimal-resume#readme",
+  "homepage": "https://github.com/murraco/minimal-resume-theme#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/murraco/jekyll-theme-minimal-resume.git"
+    "url": "git+https://github.com/murraco/minimal-resume-theme.git"
   },
   "bugs": {
-    "url": "https://github.com/murraco/jekyll-theme-minimal-resume/issues"
+    "url": "https://github.com/murraco/minimal-resume-theme/issues"
   },
   "license": "MIT",
   "dependencies": {

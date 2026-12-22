@@ -1,4 +1,4 @@
-# Jekyll Theme Minimal Resume
+# Minimal Resume Theme
 
 Minimal Jekyll theme for a one-page resume
 
@@ -38,7 +38,7 @@ flowchart LR
 ## File structure
 
 ```text
-jekyll-theme-minimal-resume/
+minimal-resume-theme/
 ├── .gitattributes           # marks src/styles/lib as vendored for GitHub's language bar
 ├── .github/
 │   └── dependabot.yml       # monthly dependency updates
@@ -77,11 +77,11 @@ jekyll-theme-minimal-resume/
 
 Requirements: Ruby 3.3.14 (pinned in `.ruby-version`), [Bundler](https://bundler.io/) and Node.js 24 or newer.
 
-[Fork the repository](https://github.com/murraco/jekyll-theme-minimal-resume/fork) first so the site is yours, then clone your fork:
+[Fork the repository](https://github.com/murraco/minimal-resume-theme/fork) first so the site is yours, then clone your fork:
 
 ```bash
-git clone https://github.com/<your-username>/jekyll-theme-minimal-resume.git
-cd jekyll-theme-minimal-resume
+git clone https://github.com/<your-username>/minimal-resume-theme.git
+cd minimal-resume-theme
 bundle install
 npm ci
 npm run serve
@@ -168,4 +168,4 @@ Released under the [MIT License](LICENSE).
 
 ## Support
 
-Questions or problems? [Open an issue](https://github.com/murraco/jekyll-theme-minimal-resume/issues).
+Questions or problems? [Open an issue](https://github.com/murraco/minimal-resume-theme/issues).
