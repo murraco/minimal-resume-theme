@@ -1,4 +1,4 @@
-# "What I Do" section — expertise panels below the hero.
+# "What I Do" section: expertise panels below the hero.
 #
 # Fields per section:
 #   title     (required)  panel heading
@@ -7,7 +7,7 @@
 #   icons     (optional)  array of Devicon CSS class names
 #
 # Devicon class names: https://devicon.dev/
-# 3 panels reads best — they render in a single row on desktop.
+# Three panels read best: they render in a single row on desktop.
 
 intro_title: What I Do
 

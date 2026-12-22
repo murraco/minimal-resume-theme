@@ -46,7 +46,7 @@
   }
 }
 
-/* Three-column expertise grid — separator lines, no card backgrounds */
+/* Three-column expertise grid with separator lines and no card backgrounds */
 .user {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -58,7 +58,7 @@
   }
 }
 
-/* Individual expertise panel — editorial, not interactive */
+/* Expertise panel: editorial, not interactive */
 .tech {
   display: flex;
   flex-direction: column;
@@ -80,7 +80,7 @@
     &:last-child { box-shadow: none; }
   }
 
-  /* Short decorative rule — replaces the CTA-style accent border */
+  /* Short decorative rule above the icons */
   &::before {
     content: '';
     display: block;
@@ -129,7 +129,7 @@
   i { line-height: 1; }
 }
 
-/* Metric caption — subtle border-top rule, no pill styling */
+/* Metric caption: a subtle border-top rule, no pill styling */
 .tech-highlight {
   order: 4;
   display: block;
