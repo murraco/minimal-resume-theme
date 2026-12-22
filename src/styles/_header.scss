@@ -1,3 +1,5 @@
+@use 'vars' as *;
+
 /* ── Hero ─────────────────────────────────────────────────── */
 #particles-js {
   background: var(--color-bg, $main);
