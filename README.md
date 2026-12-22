@@ -2,11 +2,11 @@
 
 Minimal one-page resume theme for Jekyll, with an animated particle background and all content in YAML
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/24d80ae8-c3d9-4645-a6d8-9e97fc8dec3c/deploy-status)](https://app.netlify.com/sites/jekyll-theme-minimal-resume/deploys)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/24d80ae8-c3d9-4645-a6d8-9e97fc8dec3c/deploy-status)](https://app.netlify.com/projects/minimal-resume-theme/deploys)
 
-A single-page resume with an animated particle hero, contact icons and an expertise section driven by a YAML file, so the content needs no HTML editing. See it in the [live demo](https://jekyll-theme-minimal-resume.netlify.app). Based on the [Particle](https://github.com/nrandecker/particle) theme by [Nathan Randecker](https://github.com/nrandecker).
+A single-page resume with an animated particle hero, contact icons and an expertise section driven by a YAML file, so the content needs no HTML editing. See it in the [live demo](https://minimal-resume-theme.netlify.app). Based on the [Particle](https://github.com/nrandecker/particle) theme by [Nathan Randecker](https://github.com/nrandecker).
 
-[![Resume hero with the name, title and contact icons over an animated particle background](screenshot.png)](https://jekyll-theme-minimal-resume.netlify.app)
+[![Resume hero with the name, title and contact icons over an animated particle background](screenshot.png)](https://minimal-resume-theme.netlify.app)
 
 ## Features
 

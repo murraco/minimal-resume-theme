@@ -6,7 +6,7 @@ lang: en
 social_image: /assets/favicon.png
 og_locale: en_US
 theme_color: "#1a222c"
-url: "https://jekyll-theme-minimal-resume.netlify.app" # the base hostname and protocol of your site
+url: "https://minimal-resume-theme.netlify.app" # the base hostname and protocol of your site
 
 # User settings
 username: Mauricio Urraco
