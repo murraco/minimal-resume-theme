@@ -1,7 +1,7 @@
 {
   "name": "minimal-resume-theme",
   "version": "1.0.0",
-  "description": "Minimal Jekyll theme for a one-page resume",
+  "description": "Minimal one-page resume theme for Jekyll, with an animated particle background and all content in YAML",
   "private": true,
   "scripts": {
     "build": "gulp build",
