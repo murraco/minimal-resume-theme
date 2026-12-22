@@ -2,7 +2,7 @@ FROM ruby:3.3-bookworm
 
 RUN apt-get update -qq \
   && apt-get install -y --no-install-recommends ca-certificates curl \
-  && curl -fsSL https://deb.nodesource.com/setup_20.x | bash - \
+  && curl -fsSL https://deb.nodesource.com/setup_24.x | bash - \
   && apt-get install -y --no-install-recommends nodejs \
   && rm -rf /var/lib/apt/lists/*
 
