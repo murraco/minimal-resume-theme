@@ -23,5 +23,19 @@ github_username: murraco
 # medium_url: lorem_ipsum.medium.com
 # gplus_username:  lorem_ipsum
 
-exclude: ['package.json', 'src', 'node_modules', 'vendor']
+exclude:
+  - Dockerfile
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - docker
+  - docker-compose.dev.yml
+  - docker-compose.yml
+  - gulpfile.js
+  - node_modules
+  - package-lock.json
+  - package.json
+  - screenshot.png
+  - src
+  - vendor
 
