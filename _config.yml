@@ -6,7 +6,6 @@ lang: en
 social_image: /assets/favicon.png
 og_locale: en_US
 theme_color: "#1a222c"
-# baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://jekyll-theme-minimal-resume.netlify.app" # the base hostname and protocol of your site
 
 # User settings
@@ -14,12 +13,8 @@ username: Mauricio Urraco
 user_description: Senior software engineer with 10+ years of experience building web platforms, APIs, and the infrastructure underneath them. I’ve worked across Argentina, France, and the UK, from research at Inria to blockchain tooling at Radix DLT. I joined Grapevine, a US giving platform, as its third engineer, and over six years became the largest contributor to its Django backend, maintaining the Stripe integration behind roughly $47M in donations and building its messaging system end to end, from data model to UI. I work primarily with Python, Django, PostgreSQL, TypeScript, and Angular, and maintain open-source projects with over 2,500 GitHub stars.
 user_title: Senior Software Engineer
 email: mauriurraco@gmail.com
-# twitter_username: lorem_ipsum
 linkedin_username: murraco
 github_username: murraco
-# medium_username: lorem_ipsum
-# medium_url: lorem_ipsum.medium.com
-# gplus_username:  lorem_ipsum
 
 exclude:
   - Dockerfile
