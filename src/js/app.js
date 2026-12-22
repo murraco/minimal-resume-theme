@@ -1,13 +1,11 @@
-/* sweetScroll load */
 document.addEventListener("DOMContentLoaded", function () {
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   if (!reduceMotion) {
-    new SweetScroll({/* some options */});
+    new SweetScroll();
   }
 
   if (!reduceMotion) {
-    /* particlesJS.load(@dom-id, @path-json, @callback (optional)); */
     particlesJS('particles-js', {
     "particles": {
       "number": {
