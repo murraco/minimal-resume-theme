@@ -1,4 +1,4 @@
-# Bind-mount the repo for development; see README (Docker section).
+# Bind-mount the repo for development; see the README Quick start.
 # docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
 
 services:
