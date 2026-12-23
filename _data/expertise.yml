@@ -14,7 +14,7 @@ intro_title: What I Do
 sections:
   - title: Backend & Payments
     body: >-
-      Python, Django, and DRF on PostgreSQL and Redis, with earlier work in Java, Spring Boot, and Node.js. I own systems end to end: data models, versioned REST APIs, background job pipelines, and risky data migrations. That includes six years as main maintainer of a Stripe integration covering destination charges, PaymentIntents, ACH, 3DS, and multicurrency.
+      Python, Django, and DRF on PostgreSQL and Redis, with earlier work in Java, Spring Boot, and Node.js. I own systems end to end: data models, versioned REST APIs, background jobs, and risky migrations. That includes six years as main maintainer of a Stripe integration covering PaymentIntents, ACH, 3DS, and multicurrency, and the live platform’s move from Heroku to AWS.
     highlight: "10+ yrs · ~$47M in donations processed"
     icons:
       - devicon-python-plain colored
@@ -32,12 +32,12 @@ sections:
       - devicon-javascript-plain colored
       - devicon-sass-original colored
 
-  - title: Infrastructure & Cloud
+  - title: Applied AI
     body: >-
-      Docker, AWS (ECS, Lambda, CloudWatch), Terraform, and CI/CD pipelines. I containerized a live payments platform for its move from Heroku to AWS, using one image that ran on both so there was never a cutover, and built the log and alarm pipeline the team watches production through.
-    highlight: "Heroku → AWS ECS · Zero-downtime deploys"
+      LLM applications on the same Python and PostgreSQL stack. I built lorebase, a self-hosted RAG over notes, PDFs, and GitHub repos: hybrid search with pgvector and full-text search, a cross-encoder reranker, and answers whose citations the server checks against what the model was given. A RAGAS-scored golden set measures each change, and an MCP server lets Claude Code search the same index.
+    highlight: "RAG · Evals · MCP · Claude Code"
     icons:
+      - devicon-python-plain colored
+      - devicon-postgresql-plain colored
       - devicon-docker-plain colored
-      - devicon-amazonwebservices-plain colored
-      - devicon-linux-plain colored
-      - devicon-git-plain colored
+      - devicon-github-plain colored
