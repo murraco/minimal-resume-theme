@@ -40,8 +40,6 @@ flowchart LR
 ```text
 minimal-resume-theme/
 ├── .gitattributes           # marks src/styles/lib as vendored for GitHub's language bar
-├── .github/
-│   └── dependabot.yml       # monthly dependency updates
 ├── .ruby-version            # pinned Ruby
 ├── _config.yml              # site and profile settings
 ├── _data/
